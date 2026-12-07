@@ -1,9 +1,12 @@
 {
-  "owner": {
-    "username": "Khayom1",
-    "email": "prafessorittiloot@gmail.com"
-  },
-  "records": {
-    "CNAME": "Khayom1.github.io"
-  }
+    "owner": {
+        "username": "Khayom1",
+        "email": "prafessorittiloot@gmail.com"
+    },
+    "records": {
+        "URL": "https://veyrost.com"
+    },
+    "redirect_config": {
+        "redirect_paths": true
+    }
 }
