@@ -1,12 +1,12 @@
 {
-    "owner": {
-        "username": "Khayom1",
-        "email": "prafessorittiloot@gmail.com"
-    },
-    "records": {
-        "URL": "https://veyrost.com"
-    },
-    "redirect_config": {
-        "redirect_paths": true
-    }
+  "owner": {
+    "username": "Khayom1",
+    "email": "prafessorittiloot@gmail.com"
+  },
+  "records": {
+    "URL": "https://veyrost.com"
+  },
+  "redirect_config": {
+    "redirect_paths": true
+  }
 }
